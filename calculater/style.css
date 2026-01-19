@@ -1,0 +1,45 @@
+.calculator{
+    height: 260px;
+    width: 220px;
+    background-color: black;
+    border-top: 10px solid black;
+ 
+   border-radius: 12px;
+   display: flex;
+   flex-direction: row;
+   
+   flex-wrap: wrap;
+}
+.inputs{
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-content: center;
+    
+}
+#calculation{
+    width: 160px;
+    padding-top: 2px;
+    height: 20px;
+
+}
+#result{
+    width: 160px;
+     height: 20px;
+    color: purple;
+
+
+    
+}
+button{
+    width: 60px;
+    height: 26px;
+}
+.buttons{
+    padding-left: 12px;
+    flex-direction: row;
+    
+
+}
